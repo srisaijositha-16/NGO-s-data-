@@ -1,2 +1,1 @@
-# NGO-s-data-
-It's all about storing the data of NGO'S data collection using app without using it manually
+https://ai.studio/apps/1e238f46-1d86-4da1-9595-0ff1c485e7d3
